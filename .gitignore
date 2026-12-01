@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Playwright & Vitest artifacts
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+coverage/
+
+# Local & OS files
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example

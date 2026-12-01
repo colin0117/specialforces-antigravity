@@ -1,0 +1,10 @@
+{
+  "name": "Special Forces",
+  "short_name": "Special Forces",
+  "description": "Top-down 80s arcade inspired browser shooter",
+  "start_url": ".",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#111815",
+  "theme_color": "#1b2821"
+}
